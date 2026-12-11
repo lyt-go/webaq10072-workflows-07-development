@@ -270,3 +270,19 @@ h2 {
 .handover-card { margin: .75rem 0; padding: .85rem; border: 1px solid var(--border, #d8e0e5); border-radius: .5rem; }
 .handover-card h3, .handover-card h4 { margin-block: 0 .5rem; }
 .handover-body { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* 整批送交：批次编排与送交固定在材料列表之上，其他记录插入列表时送交按钮不移动。 */
+.batch-panel { background: #fff; border: 1px solid var(--border, #d8e0e5); border-radius: 10px; padding: 14px; margin: 4px 0 18px; }
+.batch-panel > h3 { margin-top: 0; }
+.batch-compose { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 8px; }
+.batch-compose label { max-width: 26rem; }
+.batch-compose input, .batch-compose select { font: inherit; border: 1px solid #9eafa4; border-radius: 6px; padding: 8px; max-width: 100%; }
+.batch-label { margin: 6px 0; font-size: 13px; color: var(--muted); }
+.batch-items { list-style: none; padding: 0; margin: 6px 0; }
+.batch-items li { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin: .3rem 0; }
+.batch-records { max-height: min(48vh, 32rem); overflow-y: auto; }
+.batch-card { position: relative; }
+.batch-missing { color: #9a4b00; font-size: 13px; }
+/* 送交条吸附在批次卡底部，记录列表长短变化时顶边保持原位。 */
+.batch-send-bar { position: sticky; bottom: 0; margin-top: 8px; padding-top: 8px; background: linear-gradient(to bottom, transparent, #fff 35%); }
+.handover-list-scroll { max-height: min(44vh, 26rem); overflow-y: auto; }

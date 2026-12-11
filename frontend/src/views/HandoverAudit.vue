@@ -9,6 +9,7 @@ const events = computed(() => ledger.value.events.filter(r => filter.value === '
 const labels = computed(() => new Map([
   ...ledger.value.checks.map(r => [r.id, r.title] as const),
   ...ledger.value.materials.map(r => [r.id, r.title] as const),
+  ...ledger.value.batches.map(r => [r.id, `批次 · ${r.title}`] as const),
   ...ledger.value.handovers.map(r => [r.id, ledger.value.materials.find(m => m.id === r.materialId)?.title ?? '归档材料'] as const),
 ]))
 </script>
